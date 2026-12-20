@@ -12,12 +12,20 @@
     <header class="header">
         <div class="container header__container">
             <a href="index.html" class="logo"><span class="logo__icon">▶</span> CUT/CLASS</a>
+
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
             <nav class="nav">
                 <a href="education.html" class="nav__link">Обучение</a>
                 <a href="practice.html" class="nav__link">Практика</a>
                 <a href="#" class="nav__link">Ресурсы</a>
             </nav>
-            <a href="profile.html" class="btn btn--outline" style="background: var(--text-main); color: var(--white);">👤 Профиль</a>
+
+            <a href="profile.html" class="btn btn--dark header__action">👤 Профиль</a>
         </div>
     </header>
 
@@ -25,77 +33,85 @@
         <div class="page-header">
             <div>
                 <div class="tag">Личный кабинет · поток 08</div>
-                <h1 class="section-title" style="margin-bottom: 0;">ПРОФИЛЬ</h1>
+                <h1 class="section-title page-header__title">ПРОФИЛЬ</h1>
             </div>
         </div>
 
         <div class="profile-card">
-            <div class="profile-info">
-                <div class="profile-avatar">ИИ</div>
+            <div class="profile-card__info">
+                <div class="profile-card__avatar">ИИ</div>
                 <div>
-                    <div class="profile-name">Иван Иванов</div>
-                    <div class="profile-email">ivan.ivanov@example.com</div>
+                    <div class="profile-card__name">Иван Иванов</div>
+                    <div class="profile-card__email">ivan.ivanov@example.com</div>
                 </div>
             </div>
-            <button class="btn btn--outline" style="background: var(--white);">Редактировать профиль</button>
+            <button class="btn btn--outline">Редактировать профиль</button>
         </div>
 
         <div class="profile-grid">
-            <!-- Левая колонка -->
             <div>
-                <div class="sidebar-title">МОИ КУРСЫ <span style="float: right; color: var(--text-muted);">2 КУРСА</span></div>
-                <div class="courses-list">
+                <div class="sidebar__title sidebar__title-row">
+                    <span>МОИ КУРСЫ</span>
+                    <span class="sidebar__count">2 КУРСА</span>
+                </div>
+
+                <div class="courses__list">
                     <div class="course-card">
-                        <div class="course-header"><span>КУРС</span></div>
-                        <div class="course-title">Основы монтажа</div>
-                        <div class="course-progress">
+                        <div class="course-card__header"><span>КУРС</span></div>
+                        <div class="course-card__title">Основы монтажа</div>
+                        <div class="course-card__progress">
                             <span>Модуль 3 из 10</span>
-                            <div class="course-bar"><div class="course-bar-fill" style="width: 30%;"></div></div>
+                            <div class="course-card__bar">
+                                <div class="course-card__fill course-card__fill--30"></div>
+                            </div>
                             <span>30%</span>
                         </div>
                     </div>
 
                     <div class="course-card">
-                        <div class="course-header"><span>КУРС</span></div>
-                        <div class="course-title">Цветокоррекция</div>
-                        <div class="course-progress">
+                        <div class="course-card__header"><span>КУРС</span></div>
+                        <div class="course-card__title">Цветокоррекция</div>
+                        <div class="course-card__progress">
                             <span>Модуль 7 из 10</span>
-                            <div class="course-bar"><div class="course-bar-fill" style="width: 70%;"></div></div>
+                            <div class="course-card__bar">
+                                <div class="course-card__fill course-card__fill--70"></div>
+                            </div>
                             <span>70%</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="sidebar-title" style="margin-top: 40px;">ДОСТИЖЕНИЯ</div>
-                <div class="achievements-grid">
-                    <div class="achievement achievement--unlocked">
-                        <div class="achievement-icon">🏆</div>
-                        <div class="achievement-title">Основы монтажа</div>
-                    </div>
-                    <div class="achievement" style="opacity: 0.5;">
-                        <div class="achievement-icon">🏆</div>
-                        <div class="achievement-title">Цвет и настроение</div>
-                    </div>
-                    <div class="achievement" style="opacity: 0.5;">
-                        <div class="achievement-icon">🏆</div>
-                        <div class="achievement-title">Профессия: монтажёр</div>
+                <div class="achievements">
+                    <div class="sidebar__title">ДОСТИЖЕНИЯ</div>
+                    <div class="achievements__grid">
+                        <div class="achievement achievement--unlocked">
+                            <div class="achievement__icon">🏆</div>
+                            <div class="achievement__title">Основы монтажа</div>
+                        </div>
+                        <div class="achievement achievement--locked">
+                            <div class="achievement__icon">🏆</div>
+                            <div class="achievement__title">Цвет и настроение</div>
+                        </div>
+                        <div class="achievement achievement--locked">
+                            <div class="achievement__icon">🏆</div>
+                            <div class="achievement__title">Профессия: монтажёр</div>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Правая колонка -->
-            <div>
-                <div class="sidebar-title">НАСТРОЙКИ</div>
-                <div class="settings-list">
-                    <div class="settings-item">
+            <div class="settings">
+                <div class="sidebar__title">НАСТРОЙКИ</div>
+                <div class="settings__list">
+                    <div class="settings__item">
                         <span>Сменить пароль</span>
                         <span>→</span>
                     </div>
-                    <div class="settings-item">
+                    <div class="settings__item">
                         <span>Уведомления</span>
                         <span>→</span>
                     </div>
-                    <div class="settings-item text-accent">
+                    <div class="settings__item settings__item--accent">
                         <span>Выйти</span>
                         <span>→</span>
                     </div>
@@ -115,5 +131,14 @@
         </div>
     </footer>
 
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav');
+        if (burger && nav) {
+            burger.addEventListener('click', () => {
+                nav.classList.toggle('nav--open');
+            });
+        }
+    </script>
 </body>
 </html>
