@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUT/CLASS - Обучение</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo"><span class="logo__icon">▶</span> CUT/CLASS</a>
+            <nav class="nav">
+                <a href="education.html" class="nav__link active">Обучение</a>
+                <a href="practice.html" class="nav__link">Практика</a>
+                <a href="#" class="nav__link">Ресурсы</a>
+            </nav>
+            <a href="#" class="btn btn--outline">Вход</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1 class="section-title">ОБУЧЕНИЕ</h1>
+            <p>Последовательный путь от основ к уверенной работе на площадке.</p>
+        </div>
+
+        <div class="progress-section">
+            <div class="progress-info">
+                <span>Ваш прогресс: 30%</span>
+                <span style="color: var(--text-muted);">12 из 40 уроков</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-bar__fill"></div>
+            </div>
+        </div>
+
+        <div class="module-list">
+            <div class="module">
+                <div class="module__left">
+                    <span class="module__num">01</span>
+                    <span class="module__title">Основы теории</span>
+                </div>
+                <div class="module__right">
+                    <span class="module__status"><span class="status-dot"></span> Пройдено</span>
+                    <span>→</span>
+                </div>
+            </div>
+
+            <div class="module">
+                <div class="module__left">
+                    <span class="module__num">02</span>
+                    <span class="module__title">Свет и звук</span>
+                </div>
+                <div class="module__right">
+                    <span class="module__status"><span class="status-dot"></span> Пройдено</span>
+                    <span>→</span>
+                </div>
+            </div>
+
+            <div class="module active">
+                <div class="module__left">
+                    <span class="module__num" style="color: var(--accent);">03</span>
+                    <span class="module__title">Композиция кадра</span>
+                </div>
+                <div class="module__right">
+                    <span class="module__status"><span class="status-dot status-dot--purple"></span> Активно</span>
+                    <span style="color: var(--accent);">→</span>
+                </div>
+            </div>
+
+            <div class="module" style="opacity: 0.6;">
+                <div class="module__left">
+                    <span class="module__num">04</span>
+                    <span class="module__title">Монтаж</span>
+                </div>
+                <div class="module__right">
+                    <span class="module__status"><span class="status-dot" style="background: transparent; border: 1px solid var(--text-muted);"></span> Заблокирован</span>
+                    <span>→</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <a href="index.html" class="logo">▶ CUT/CLASS</a>
+            <div>© 2026 CUT/CLASS. Образовательная платформа для видеомонтажеров.</div>
+            <div class="footer__links">
+                <a href="#">Поддержка</a>
+                <a href="#">Правила</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
