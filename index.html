@@ -11,13 +11,21 @@
 
     <header class="header">
         <div class="container header__container">
-            <div class="logo"><span class="logo__icon">▶</span> CUT/CLASS</div>
+            <a href="index.html" class="logo"><span class="logo__icon">▶</span> CUT/CLASS</a>
+
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
             <nav class="nav">
                 <a href="education.html" class="nav__link">Обучение</a>
                 <a href="practice.html" class="nav__link">Практика</a>
                 <a href="#" class="nav__link">Ресурсы</a>
             </nav>
-            <a href="#" class="btn btn--outline">Вход</a>
+
+            <a href="#" class="btn btn--outline header__action">Вход</a>
         </div>
     </header>
 
@@ -41,10 +49,10 @@
     <section class="features">
         <div class="container">
             <div class="features__header">
-                <h2 class="section-title" style="text-transform: none; font-size: 32px;">Всё для роста в профессии</h2>
-                <p style="color: var(--text-muted); font-size: 14px;">Четыре модуля. Один понятный маршрут.</p>
+                <h2 class="section-title section-title--plain">Всё для роста в профессии</h2>
+                <p class="features__subtitle">Четыре модуля. Один понятный маршрут.</p>
             </div>
-            
+
             <div class="features__grid">
                 <div class="card">
                     <div class="card__top"><span>📖</span><span class="card__num">01</span></div>
@@ -76,7 +84,7 @@
 
     <footer class="footer">
         <div class="container footer__container">
-            <div class="logo">▶ CUT/CLASS</div>
+            <a href="index.html" class="logo">▶ CUT/CLASS</a>
             <div>© 2026 CUT/CLASS. Образовательная платформа для видеомонтажеров.</div>
             <div class="footer__links">
                 <a href="#">Поддержка</a>
@@ -85,5 +93,14 @@
         </div>
     </footer>
 
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav');
+        if (burger && nav) {
+            burger.addEventListener('click', () => {
+                nav.classList.toggle('nav--open');
+            });
+        }
+    </script>
 </body>
 </html>
