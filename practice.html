@@ -12,12 +12,20 @@
     <header class="header">
         <div class="container header__container">
             <a href="index.html" class="logo"><span class="logo__icon">▶</span> CUT/CLASS</a>
+
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
             <nav class="nav">
                 <a href="education.html" class="nav__link">Обучение</a>
-                <a href="practice.html" class="nav__link active">Практика</a>
+                <a href="practice.html" class="nav__link nav__link--active">Практика</a>
                 <a href="#" class="nav__link">Ресурсы</a>
             </nav>
-            <a href="#" class="btn btn--outline">Вход</a>
+
+            <a href="#" class="btn btn--outline header__action">Вход</a>
         </div>
     </header>
 
@@ -25,66 +33,64 @@
         <div class="page-header">
             <div>
                 <div class="tag">Рабочее пространство · поток 08</div>
-                <h1 class="section-title" style="margin-bottom: 0;">ПРАКТИКА</h1>
+                <h1 class="section-title page-header__title">ПРАКТИКА</h1>
             </div>
         </div>
 
         <div class="tabs">
-            <button class="tab active">Разборы работ</button>
-            <button class="tab">Домашние задания</button>
-            <button class="tab">Мое портфолио</button>
+            <button class="tabs__btn tabs__btn--active">Разборы работ</button>
+            <button class="tabs__btn">Домашние задания</button>
+            <button class="tabs__btn">Мое портфолио</button>
         </div>
 
         <div class="practice-layout">
-            <!-- Левая колонка с заданиями -->
             <div>
-                <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 11px; font-weight: 600; color: var(--text-muted);">
+                <div class="tasks__header">
                     <span>ТЕКУЩИЕ ЗАДАНИЯ</span>
                     <span>3 ИЗ 5</span>
                 </div>
-                
+
                 <div class="task-list">
                     <div class="task-card">
-                        <div class="task-info">
-                            <div class="task-tag">Практика / 01 &nbsp;&nbsp; до 18 октября</div>
-                            <div class="task-title">Задание №1: Снять короткий метр</div>
-                            <div class="task-desc">Соберите историю длительностью до 90 секунд из 8–12 планов. Сохраните ясную драматургию и единый визуальный ритм.</div>
+                        <div class="task-card__info">
+                            <div class="task-card__tag">Практика / 01 &nbsp;&nbsp; до 18 октября</div>
+                            <div class="task-card__title">Задание №1: Снять короткий метр</div>
+                            <div class="task-card__desc">Соберите историю длительностью до 90 секунд из 8–12 планов. Сохраните ясную драматургию и единый визуальный ритм.</div>
                         </div>
                         <a href="#" class="btn btn--primary">Загрузить работу</a>
                     </div>
 
                     <div class="task-card">
-                        <div class="task-info">
-                            <div class="task-tag">Практика / 02 &nbsp;&nbsp; до 24 октября</div>
-                            <div class="task-title">Задание №2: Смонтировать диалог</div>
-                            <div class="task-desc">Синхронизируйте материал с двух камер и выстройте монтаж по репликам. Следите за осью, крупностями и естественностью склеек.</div>
+                        <div class="task-card__info">
+                            <div class="task-card__tag">Практика / 02 &nbsp;&nbsp; до 24 октября</div>
+                            <div class="task-card__title">Задание №2: Смонтировать диалог</div>
+                            <div class="task-card__desc">Синхронизируйте материал с двух камер и выстройте монтаж по репликам. Следите за осью, крупностями и естественностью склеек.</div>
                         </div>
                         <a href="#" class="btn btn--primary">Загрузить работу</a>
                     </div>
 
                     <div class="task-card">
-                        <div class="task-info">
-                            <div class="task-tag">Практика / 03 &nbsp;&nbsp; до 31 октября</div>
-                            <div class="task-title">Задание №3: Создать динамичный тизер</div>
-                            <div class="task-desc">Соберите 30-секундный тизер под музыкальный трек и выделите глитч. Поработайте с темпом, акцентами и финальным звуковым переходом.</div>
+                        <div class="task-card__info">
+                            <div class="task-card__tag">Практика / 03 &nbsp;&nbsp; до 31 октября</div>
+                            <div class="task-card__title">Задание №3: Создать динамичный тизер</div>
+                            <div class="task-card__desc">Соберите 30-секундный тизер под музыкальный трек и выделите глитч. Поработайте с темпом, акцентами и финальным звуковым переходом.</div>
                         </div>
                         <a href="#" class="btn btn--primary">Загрузить работу</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Правая колонка (Сайдбар) -->
-            <aside>
-                <div class="sidebar-title">Обратная связь</div>
+            <aside class="sidebar">
+                <div class="sidebar__title">Обратная связь</div>
                 <div class="feedback-card">
-                    <div class="feedback-title">Последний фидбек от куратора</div>
-                    <div class="feedback-text">Темп первой половины работает хорошо. Во второй сократите паузы перед репликами и точнее подбейте монтажные акценты в музыку.</div>
-                    
+                    <div class="feedback-card__title">Последний фидбек от куратора</div>
+                    <div class="feedback-card__text">Темп первой половины работает хорошо. Во второй сократите паузы перед репликами и точнее подбейте монтажные акценты в музыку.</div>
+
                     <div class="curator">
-                        <div class="curator-avatar">АК</div>
+                        <div class="curator__avatar">АК</div>
                         <div>
-                            <div class="curator-name">Анна Кристова</div>
-                            <div class="curator-role">Куратор потока · 12:40</div>
+                            <div class="curator__name">Анна Кристова</div>
+                            <div class="curator__role">Куратор потока · 12:40</div>
                         </div>
                     </div>
                 </div>
@@ -103,5 +109,14 @@
         </div>
     </footer>
 
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav');
+        if (burger && nav) {
+            burger.addEventListener('click', () => {
+                nav.classList.toggle('nav--open');
+            });
+        }
+    </script>
 </body>
 </html>
