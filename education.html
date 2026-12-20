@@ -12,32 +12,40 @@
     <header class="header">
         <div class="container header__container">
             <a href="index.html" class="logo"><span class="logo__icon">▶</span> CUT/CLASS</a>
+
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
             <nav class="nav">
-                <a href="education.html" class="nav__link active">Обучение</a>
+                <a href="education.html" class="nav__link nav__link--active">Обучение</a>
                 <a href="practice.html" class="nav__link">Практика</a>
                 <a href="#" class="nav__link">Ресурсы</a>
             </nav>
-            <a href="#" class="btn btn--outline">Вход</a>
+
+            <a href="#" class="btn btn--outline header__action">Вход</a>
         </div>
     </header>
 
     <main class="container">
         <div class="page-header">
-            <h1 class="section-title">ОБУЧЕНИЕ</h1>
-            <p>Последовательный путь от основ к уверенной работе на площадке.</p>
+            <h1 class="section-title page-header__title">ОБУЧЕНИЕ</h1>
+            <p class="page-header__text">Последовательный путь от основ к уверенной работе на площадке.</p>
         </div>
 
-        <div class="progress-section">
-            <div class="progress-info">
+        <div class="progress">
+            <div class="progress__info">
                 <span>Ваш прогресс: 30%</span>
-                <span style="color: var(--text-muted);">12 из 40 уроков</span>
+                <span class="progress__count">12 из 40 уроков</span>
             </div>
-            <div class="progress-bar">
-                <div class="progress-bar__fill"></div>
+            <div class="progress__bar">
+                <div class="progress__fill"></div>
             </div>
         </div>
 
-        <div class="module-list">
+        <div class="modules">
             <div class="module">
                 <div class="module__left">
                     <span class="module__num">01</span>
@@ -60,24 +68,24 @@
                 </div>
             </div>
 
-            <div class="module active">
+            <div class="module module--active">
                 <div class="module__left">
-                    <span class="module__num" style="color: var(--accent);">03</span>
+                    <span class="module__num module__num--accent">03</span>
                     <span class="module__title">Композиция кадра</span>
                 </div>
                 <div class="module__right">
-                    <span class="module__status"><span class="status-dot status-dot--purple"></span> Активно</span>
-                    <span style="color: var(--accent);">→</span>
+                    <span class="module__status"><span class="status-dot status-dot--accent"></span> Активно</span>
+                    <span class="module__arrow--accent">→</span>
                 </div>
             </div>
 
-            <div class="module" style="opacity: 0.6;">
+            <div class="module module--locked">
                 <div class="module__left">
                     <span class="module__num">04</span>
                     <span class="module__title">Монтаж</span>
                 </div>
                 <div class="module__right">
-                    <span class="module__status"><span class="status-dot" style="background: transparent; border: 1px solid var(--text-muted);"></span> Заблокирован</span>
+                    <span class="module__status"><span class="status-dot status-dot--empty"></span> Заблокирован</span>
                     <span>→</span>
                 </div>
             </div>
@@ -95,5 +103,14 @@
         </div>
     </footer>
 
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav');
+        if (burger && nav) {
+            burger.addEventListener('click', () => {
+                nav.classList.toggle('nav--open');
+            });
+        }
+    </script>
 </body>
 </html>
